@@ -4,10 +4,10 @@ Warning:
 .git Ordner nicht mitcomitten!
 
 Definition of Done:
-Die Beschreibung auf github
-Github-Issue des Items ist closed und die Spent Time ist eingetragen.
-Für das Item relevante Dateien sind committed auf Github und SVN.
-Der Tutor hat die Erfüllung bestätigt.
+- Die Beschreibung auf github
+- Github-Issue des Items ist closed und die Spent Time ist eingetragen.
+- Für das Item relevante Dateien sind committed auf Github und SVN.
+- Der Tutor hat die Erfüllung bestätigt.
 
 
 Workflow:
