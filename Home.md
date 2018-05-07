@@ -1,4 +1,4 @@
-#Welcome to the Singularity wiki!
+Welcome to the Singularity wiki!
 
 ## Warning
 .git Ordner nicht mitcomitten!
