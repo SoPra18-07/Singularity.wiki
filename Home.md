@@ -23,4 +23,4 @@
 The code will be reviewed according to the assignments in the [[Reviewer Assignments|Reviewer Assignments]] page
 
 ## .gitignore
-The '.gitignore' file is currently set for Visual Studio, C++, C#, ReSharper, Windows, and macOS.
+The `.gitignore` file is currently set for Visual Studio, C++, C#, ReSharper, Windows, and macOS.
