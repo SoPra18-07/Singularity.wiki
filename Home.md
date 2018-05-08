@@ -21,8 +21,11 @@ Welcome to the Singularity wiki!
 ## Code review
 The code will be reviewed according to the assignments in the [[Reviewer Assignments|Reviewer Assignments]] page
 
-## .gitignore
+#### .git folder
+do not add this in the svn!
+
+#### .gitignore
 The `.gitignore` file is currently set for Visual Studio, C++, C#, ReSharper, Windows, and macOS.
 
-## .travis.yml
+#### .travis.yml
 This is the configuration file for Travis. Do not change!
