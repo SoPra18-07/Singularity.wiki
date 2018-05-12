@@ -2,10 +2,10 @@ The following is the reviewer assignment table. The person on the left is tasked
 
 | User    | Reviews |
 |---------|---------|
-| Felix   | Leonard |
-| Yvan    | Felix   |
-| Julian  | Yvan    |
-| Anselm  | Julian  |
-| Nina    | Anselm  |
-| Norbert | Nina    |
-| Leonard | Norbert |
+| Felix   | Leonard (Confectio) | 
+| Yvan    | Felix   (fkarg)|
+| Julian  | Yvan    (yvan674)|
+| Anselm  | Julian  (Ativelox)|
+| Nina    | Anselm  (eciaF)|
+| Norbert | Nina    (hufflepuff79)|
+| Leonard | Norbert (balazn|
