@@ -2,13 +2,16 @@ Welcome to the Singularity wiki!
 
 ## Workflow
 - Issue und genaue Beschreibung des Tasks wird erstellt
-- Erstellt einen neuen Branch mit Referenzierung des Issues (mit #<nr>)
+- Erstellt einen neuen Branch mit Referenzierung des Issues (mit #\<nr\>)
 - Arbeiten auf dem Branch (sichergehen!)
 - Committen und pushen auf den branch
-- Spezifikation des Issues sollte erfüllt sein und nichts weiter kaputt sein.
-- Pull-Request (mit nachricht closes #<nr>)
-- jemand anderes macht die Review und mergt in den master solange Travis bauen kann
-- auf SVN Committen
+- Spezifikation des Issues sowie der Architektur sollten soweit möglich erfüllt sein und nichts weiter kaputt sein.
+- Pull-Request (mit nachricht closes #\<nr\>)
+- gleichzeitig: auf Whatsapp dem Reviewer bescheidsagen dass er was tun soll
+- sollte sich dieser nicht innerhalb von 30min melden, soll jemand anderes Reviewen
+- Reviewer meldet sich beim Autor mit resultat
+- wenn alles ok:
+- Autor Committet auf SVN // davor darf niemand anderes etwas auf SVN machen, andernfalls ist der Autor dafür verantwortlich, dass die SVN-history korrekt seine arbeit beinhaltet
 - Autor löscht branch
 
 ## Definition of Done
