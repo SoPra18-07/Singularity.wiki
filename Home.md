@@ -16,7 +16,8 @@ Welcome to the Singularity wiki!
 
 ## Definition of Done
 - Die Beschreibung des Issue's auf GitHub ist erfüllt.
-- GitHub-Issue des Items war in 'Review' und wurde von jemanden reviewt
+- Die Architektur ist erfüllt soweit möglich
+- Code wurde Reviewt und für gut befunden
 - Merge in den Master branch durch reviewer (Travis muss es bauen können)
 - Für das Item relevante Dateien sind committed auf GitHub und im SVN.
 - Der Tutor hat die Erfüllung bestätigt.
