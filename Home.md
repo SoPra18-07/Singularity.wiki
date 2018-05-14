@@ -7,8 +7,8 @@ Welcome to the Singularity wiki!
 - Committen und pushen auf den branch
 - Spezifikation des Issues sollte erfüllt sein und nichts weiter kaputt sein.
 - Pull-Request (mit nachricht closes #<nr>)
-- auf SVN Committen
 - jemand anderes macht die Review und mergt in den master solange Travis bauen kann
+- auf SVN Committen
 - Autor löscht branch
 
 ## Definition of Done
