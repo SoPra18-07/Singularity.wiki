@@ -9,5 +9,5 @@
 - Complete redesign suggested, using a unit manager as the "smart" part and having the actual
 units be dumb objects (see UML)
 
-![UML Diagram for improved unit idea](https://imgur.com/TkiMfEw)
+![UML Diagram for improved unit idea](https://i.imgur.com/TkiMfEw.png)
 
