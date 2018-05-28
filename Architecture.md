@@ -11,6 +11,7 @@
 
 <a name="combined"/>
 ## Combined
+
 ![](https://github.com/SoPra18-07/Singularity/blob/master/documents/Architecture/res/Combined.png?raw=true)
 
 <a name="distman"/>
