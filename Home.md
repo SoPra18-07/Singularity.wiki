@@ -3,8 +3,6 @@ Welcome to the Singularity wiki!
 ## Workflow / Definition of Done
 - Issue und genaue Beschreibung des Tasks wird erstellt
 - Erstellt einen neuen Branch mit Referenzierung des Issues (mit #\<nr\>)
-- Arbeiten auf dem Branch (sichergehen!)
-- Committen und pushen auf den branch
 - Sollten dinge an der Architektur geändert werden / anders implementiert werden als spezifiziert, [fkarg](https://github.com/fkarg) bescheidsagen, damit die Architektur möglichst das darstellt was wirklich der Fall ist.
 - Spezifikation des Issues sowie der Architektur sollten soweit möglich erfüllt sein und nichts weiter kaputt sein.
 - Pull-Request (mit nachricht closes #\<nr\>)
