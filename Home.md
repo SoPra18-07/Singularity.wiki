@@ -6,6 +6,7 @@ Welcome to the Singularity wiki!
 - Sollten dinge an der Architektur geändert werden / anders implementiert werden als spezifiziert, [fkarg](https://github.com/fkarg) bescheidsagen, damit die Architektur möglichst das darstellt was wirklich der Fall ist.
 - Spezifikation des Issues sowie der Architektur sollten soweit möglich erfüllt sein und nichts weiter kaputt sein.
 - Pull-Request (mit nachricht closes #\<nr\>)
+- Eventuelle Merge-Konflikte mit dem Master sind zu beheben
 - gleichzeitig: auf Whatsapp dem Reviewer bescheidsagen dass er was tun soll
 - sollte sich dieser nicht innerhalb von 30min melden, soll jemand anderes Reviewen
 - Reviewer meldet sich beim Autor mit resultat
