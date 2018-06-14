@@ -6,8 +6,10 @@
 - Platforms should be queryable using platformId (perhaps using platform/resource manager)
 
 ## Units
-- Complete redesign suggested, using a unit manager as the "smart" part and having the actual
-units be dumb objects (see UML)
 
-![UML Diagram for improved unit idea](https://i.imgur.com/TkiMfEw.png)
+## others
 
+## Things we need to look out for
+- differing Graphs (in the DistributionManager), UI
+- Enemy and friendly Units, Platforms
+- Way too many interfaces
