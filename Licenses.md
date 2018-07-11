@@ -1,6 +1,6 @@
 # Licenses
 ## Liberation Sans
-Liberation Sans used under the [SIL Open Font License](https://opensource.org/licenses/OFL-1.1)
+Licensed under the [SIL Open Font License](https://opensource.org/licenses/OFL-1.1)
 
 ## Circulation Icon
 Icons made by [OCHA](https://www.flaticon.com/authors/ocha) from [Flaticon](https://www.flaticon.com/).
