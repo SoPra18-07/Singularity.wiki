@@ -1,4 +1,3 @@
-# Licenses
 ## Liberation Sans
 Licensed under the [SIL Open Font License](https://opensource.org/licenses/OFL-1.1).
 
